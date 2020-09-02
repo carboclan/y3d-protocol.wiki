@@ -9,5 +9,5 @@ Trade: 13.65 + 17.60 ETH
 - https://etherscan.io/tx/0x629105b189f94ca7633038c17310ae5b4c367ba4b55011398c965f778a3cb234
 
 ## Sep 2nd
-Harvest:
-https://etherscan.io/tx/0x71215bf59c1fa97d10237ad938956bc2bdf08d5131c9e10236712191c7d8f103
+Harvest: 5,341.65 Crv
+- https://etherscan.io/tx/0x71215bf59c1fa97d10237ad938956bc2bdf08d5131c9e10236712191c7d8f103
